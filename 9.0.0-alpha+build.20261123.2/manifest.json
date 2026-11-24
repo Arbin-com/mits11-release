@@ -1,0 +1,43 @@
+{
+  "version": "9.0.0-alpha+build.20261123.2",
+  "channel": "alpha",
+  "published": "2026-11-24T02:23:39Z",
+  "platforms": {
+    "win-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-alpha+build.20261123.2/MITS11.9.0.0-alpha+build.20261123.2-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/785317767",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-alpha+build.20261123.2",
+      "github_asset": "MITS11.9.0.0-alpha+build.20261123.2-win-x64.zip",
+      "sha256": "10c9a3918038328009ab9a20de9de8434da73a1fc56d2538af5f69f764fa3699"
+    },
+    "linux-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-alpha+build.20261123.2/MITS11.9.0.0-alpha+build.20261123.2-linux-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/785358470",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-alpha+build.20261123.2",
+      "github_asset": "MITS11.9.0.0-alpha+build.20261123.2-linux-x64.zip",
+      "sha256": "d2a6e4105cca923a87cfbe5d6dd3440b0c35dc8aae7ead9889ec47fbb4ae43f4"
+    },
+    "osx-arm64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-alpha+build.20261123.2/MITS11.9.0.0-alpha+build.20261123.2-osx-arm64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/785357998",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-alpha+build.20261123.2",
+      "github_asset": "MITS11.9.0.0-alpha+build.20261123.2-osx-arm64.zip",
+      "sha256": "e7f6488f3b8692fb3e5bc3bc41f77475d719f11d8e6a9e131e7a90c6ef41c83e"
+    },
+    "osx-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-alpha+build.20261123.2/MITS11.9.0.0-alpha+build.20261123.2-osx-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/785355210",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-alpha+build.20261123.2",
+      "github_asset": "MITS11.9.0.0-alpha+build.20261123.2-osx-x64.zip",
+      "sha256": "2ecfa1d316705de647caf5b36ecbbfdf6d6b669fa0029ed07235a692aec90a37"
+    }
+  }
+}
