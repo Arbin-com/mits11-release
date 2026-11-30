@@ -1,0 +1,16 @@
+{
+  "version": "8.1.7",
+  "channel": "candidate",
+  "published": "2026-11-30T16:35:01Z",
+  "platforms": {
+    "win-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.7/MITS11.8.1.7-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/812786865",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.7",
+      "github_asset": "MITS11.8.1.7-win-x64.zip",
+      "sha256": "f69887b137f4c708aec8e3b270c5191d99c96993db9864390d9e3b09b8bc1fcf"
+    }
+  }
+}
