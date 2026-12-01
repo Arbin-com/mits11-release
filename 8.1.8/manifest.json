@@ -1,0 +1,43 @@
+{
+  "version": "8.1.8",
+  "channel": "candidate",
+  "published": "2026-12-01T17:39:42Z",
+  "platforms": {
+    "win-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.8/MITS11.8.1.8-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/817820970",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.8",
+      "github_asset": "MITS11.8.1.8-win-x64.zip",
+      "sha256": "e68d2372b378ecbccc6387b558727e05e14fa1423cbcf6b748064f304dd9d828"
+    },
+    "linux-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.8/MITS11.8.1.8-linux-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/818289817",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.8",
+      "github_asset": "MITS11.8.1.8-linux-x64.zip",
+      "sha256": "51fc6e0f75e0a2d860d44ed3cd56d4c94987d89bbe97d3cfaa559686f46c65c1"
+    },
+    "osx-arm64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.8/MITS11.8.1.8-osx-arm64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/818214191",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.8",
+      "github_asset": "MITS11.8.1.8-osx-arm64.zip",
+      "sha256": "857d4f898a8eda58bd5f3e40224e1bf794201c5322f740c6b07fc65dc2a7329a"
+    },
+    "osx-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.8/MITS11.8.1.8-osx-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/818210108",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.8",
+      "github_asset": "MITS11.8.1.8-osx-x64.zip",
+      "sha256": "f608922370b4d6b4eddd03f879534f6fee5bc547364534c70ea7dd094348282b"
+    }
+  }
+}
