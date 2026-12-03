@@ -1,0 +1,43 @@
+{
+  "version": "8.1.9",
+  "channel": "candidate",
+  "published": "2026-12-03T17:12:13Z",
+  "platforms": {
+    "win-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.9/MITS11.8.1.9-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/828101186",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.9",
+      "github_asset": "MITS11.8.1.9-win-x64.zip",
+      "sha256": "2694d6c5cacc2d8bcbe6c63032ceee7f83e45164977c00ef516ccec716d626e9"
+    },
+    "linux-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.9/MITS11.8.1.9-linux-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/828154339",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.9",
+      "github_asset": "MITS11.8.1.9-linux-x64.zip",
+      "sha256": "5ee13b3b38ba109e5932c1386aa0cadcab512f928c1b91e80af5fcc4cf487fd5"
+    },
+    "osx-arm64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.9/MITS11.8.1.9-osx-arm64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/828181824",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.9",
+      "github_asset": "MITS11.8.1.9-osx-arm64.zip",
+      "sha256": "7cef3f5ed2b79b98a4485ee68b82d2f60172f37bddc680b79d7909fb8c7cdbb5"
+    },
+    "osx-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.9/MITS11.8.1.9-osx-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/828176731",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.9",
+      "github_asset": "MITS11.8.1.9-osx-x64.zip",
+      "sha256": "8f6f427196a776e650b89c6c036ab294498542cef7df3fdf7f9a92c92703c1b3"
+    }
+  }
+}
