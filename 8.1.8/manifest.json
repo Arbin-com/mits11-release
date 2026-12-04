@@ -39,5 +39,10 @@
       "github_asset": "MITS11.8.1.8-osx-x64.zip",
       "sha256": "f608922370b4d6b4eddd03f879534f6fee5bc547364534c70ea7dd094348282b"
     }
+  },
+  "promoted": {
+    "at": "2026-12-04T08:37:23Z",
+    "by": "khanhtd36arb",
+    "run": "https://github.com/Arbin-com/mits11-release/actions/runs/47299129665"
   }
 }
