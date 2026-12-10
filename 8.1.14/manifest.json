@@ -1,0 +1,34 @@
+{
+  "version": "8.1.14",
+  "channel": "candidate",
+  "published": "2026-12-10T10:34:06Z",
+  "platforms": {
+    "win-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.14/MITS11.8.1.14-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/859734417",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.14",
+      "github_asset": "MITS11.8.1.14-win-x64.zip",
+      "sha256": "1359f2d1a4caeb8507e8879a1c3fb5193ccd1804516c8d67209cf86aa7b29a43"
+    },
+    "osx-arm64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.14/MITS11.8.1.14-osx-arm64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/859848983",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.14",
+      "github_asset": "MITS11.8.1.14-osx-arm64.zip",
+      "sha256": "90b966b1c4d91d31ffe4c87dd1ecc3db9d87ba087e09718fddf5e066a7a67201"
+    },
+    "osx-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.14/MITS11.8.1.14-osx-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/859832518",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.14",
+      "github_asset": "MITS11.8.1.14-osx-x64.zip",
+      "sha256": "6757c6084aae9e8d193e84787d9abbddf8d867c7ec4a9a63cd81b0ed45d70de4"
+    }
+  }
+}
