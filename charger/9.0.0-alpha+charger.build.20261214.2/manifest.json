@@ -1,0 +1,16 @@
+{
+  "version": "9.0.0-alpha+charger.build.20261214.2",
+  "channel": "alpha",
+  "published": "2026-12-14T04:56:40Z",
+  "platforms": {
+    "linux-arm64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-alpha+charger.build.20261214.2/MITS11.9.0.0-alpha+charger.build.20261214.2-linux-arm64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/877889320",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-alpha+charger.build.20261214.2",
+      "github_asset": "MITS11.9.0.0-alpha+charger.build.20261214.2-linux-arm64.zip",
+      "sha256": "9c19df1db2923a5e3961ddf411b1f3e10e89c3375176d3b621a4744545573128"
+    }
+  }
+}
