@@ -39,5 +39,11 @@
       "github_asset": "MITS11.8.1.15-osx-x64.zip",
       "sha256": "53e4a39931b21dcd31b174f5506835bb3780a620788c0cf64dfdada187e3066d"
     }
+  },
+  "promoted": {
+    "at": "2026-12-14T09:53:05Z",
+    "by": "khanhtd36arb",
+    "run": "https://github.com/Arbin-com/mits11-release/actions/runs/49258913039",
+    "note": "QA smoke test passed (MITS11-3464, comment 73788)"
   }
 }
