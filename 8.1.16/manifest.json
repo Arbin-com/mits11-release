@@ -1,0 +1,43 @@
+{
+  "version": "8.1.16",
+  "channel": "candidate",
+  "published": "2026-12-14T11:48:59Z",
+  "platforms": {
+    "win-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.16/MITS11.8.1.16-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/879182083",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.16",
+      "github_asset": "MITS11.8.1.16-win-x64.zip",
+      "sha256": "92012978e5111e84c52e35752ce296f35f6a490d540b963decb0da9a8a90b136"
+    },
+    "linux-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.16/MITS11.8.1.16-linux-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/879376100",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.16",
+      "github_asset": "MITS11.8.1.16-linux-x64.zip",
+      "sha256": "9ace2768a8453d0700c1d82adb5dad0008f811c273d98115245a035a465bff50"
+    },
+    "osx-arm64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.16/MITS11.8.1.16-osx-arm64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/879416509",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.16",
+      "github_asset": "MITS11.8.1.16-osx-arm64.zip",
+      "sha256": "ed84b6492ca1ea2ff65cccbf25809ea11df47786af1e48b234c0890691c79939"
+    },
+    "osx-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-stable/releases/download/8.1.16/MITS11.8.1.16-osx-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-stable/releases/assets/879404285",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-stable",
+      "github_tag": "8.1.16",
+      "github_asset": "MITS11.8.1.16-osx-x64.zip",
+      "sha256": "87ed6db11626462f33cbb672cc5090c11ca218ee5ec15ebbc4379eab7c5e3f6c"
+    }
+  }
+}
