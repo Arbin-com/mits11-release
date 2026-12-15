@@ -1,0 +1,25 @@
+{
+  "version": "9.0.0-alpha+build.20261214.1",
+  "channel": "alpha",
+  "published": "2026-12-15T01:51:15Z",
+  "platforms": {
+    "win-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-alpha+build.20261214.1/MITS11.9.0.0-alpha+build.20261214.1-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/882686118",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-alpha+build.20261214.1",
+      "github_asset": "MITS11.9.0.0-alpha+build.20261214.1-win-x64.zip",
+      "sha256": "c21829ea52f30413bc464ecc684b5fdac06e972db230a75536b41106d34adc18"
+    },
+    "linux-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-alpha+build.20261214.1/MITS11.9.0.0-alpha+build.20261214.1-linux-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/882737055",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-alpha+build.20261214.1",
+      "github_asset": "MITS11.9.0.0-alpha+build.20261214.1-linux-x64.zip",
+      "sha256": "f79b4d314b20ad9fa8f7e10fe94730ad227f8746cac57f798ea5ab33a63e5d59"
+    }
+  }
+}
