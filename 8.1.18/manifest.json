@@ -41,8 +41,9 @@
     }
   },
   "promoted": {
-    "at": "2026-12-17T09:27:38Z",
+    "at": "2026-12-17T09:35:33Z",
     "by": "khanhtd36arb",
-    "run": "https://github.com/Arbin-com/mits11-release/actions/runs/50020645269"
+    "run": "https://github.com/Arbin-com/mits11-release/actions/runs/50022068002",
+    "note": "QA smoke test 8.1.18 passed. Core flows work. New bugs logged separately, none blocking the main flow. Report: https://arbininstruments.atlassian.net/wiki/x/K4C5eg"
   }
 }
