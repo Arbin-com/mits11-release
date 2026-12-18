@@ -1,0 +1,43 @@
+{
+  "version": "9.0.0-dev.core+build.20261218.1",
+  "channel": "nightly",
+  "published": "2026-12-18T15:24:26Z",
+  "platforms": {
+    "osx-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-dev.core+build.20261218.1/MITS11.9.0.0-dev.core+build.20261218.1-osx-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/901656529",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-dev.core+build.20261218.1",
+      "github_asset": "MITS11.9.0.0-dev.core+build.20261218.1-osx-x64.zip",
+      "sha256": "45ddd56fac37b6109d322507ace67cd8c2720754e189aa6537afe88339ebce71"
+    },
+    "linux-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-dev.core+build.20261218.1/MITS11.9.0.0-dev.core+build.20261218.1-linux-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/901697568",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-dev.core+build.20261218.1",
+      "github_asset": "MITS11.9.0.0-dev.core+build.20261218.1-linux-x64.zip",
+      "sha256": "36691f69538317e160e9dcc45f5e328f3e0f5756c186c4c2bd3e253dcf2c9abe"
+    },
+    "osx-arm64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-dev.core+build.20261218.1/MITS11.9.0.0-dev.core+build.20261218.1-osx-arm64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/901661154",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-dev.core+build.20261218.1",
+      "github_asset": "MITS11.9.0.0-dev.core+build.20261218.1-osx-arm64.zip",
+      "sha256": "1a4d8fc814dc8a0104b2d939e752b4c77d62fe214817ac7adafe8de717c78ba1"
+    },
+    "win-x64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-dev.core+build.20261218.1/MITS11.9.0.0-dev.core+build.20261218.1-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/901563942",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-dev.core+build.20261218.1",
+      "github_asset": "MITS11.9.0.0-dev.core+build.20261218.1-win-x64.zip",
+      "sha256": "7eeb28c1b94c0f80cb1f539cb5c41eb79322bae82800fac60119e0a6c9ed02ed"
+    }
+  }
+}
