@@ -39,5 +39,11 @@
       "github_asset": "MITS11.8.1.20-win-x64.zip",
       "sha256": "a91374a6e631239390114e0c0638107921706ad16049b918237761a6765239d1"
     }
+  },
+  "promoted": {
+    "at": "2026-12-25T13:51:01Z",
+    "by": "khanhtd36arb",
+    "run": "https://github.com/Arbin-com/mits11-release/actions/runs/51795097418",
+    "note": "QA smoke test passed (MITS11-3464, comment 74934)"
   }
 }
