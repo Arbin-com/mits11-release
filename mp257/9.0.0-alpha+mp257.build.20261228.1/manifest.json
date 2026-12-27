@@ -1,0 +1,18 @@
+{
+  "version": "9.0.0-alpha+mp257.build.20261228.1",
+  "channel": "alpha",
+  "published": "2026-12-27T17:30:46Z",
+  "platforms": {
+    "linux-arm64": {
+      "url": "https://github.com/Arbin-com/MITS11-develop/releases/download/9.0.0-alpha+mp257.build.20261228.1/MITS11.9.0.0-alpha+mp257.build.20261228.1-linux-arm64.tar.zst",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/MITS11-develop/releases/assets/953510739",
+      "github_owner": "Arbin-com",
+      "github_repo": "MITS11-develop",
+      "github_tag": "9.0.0-alpha+mp257.build.20261228.1",
+      "github_asset": "MITS11.9.0.0-alpha+mp257.build.20261228.1-linux-arm64.tar.zst",
+      "sha256": "897c6e8a93bea7d94c8b36e3063723e12672d234d773084c49c7690d45fb6011",
+      "sig_sha256": "05d4c480220038c006d2adfc642c4551706e9424bc0cad123416b58c5ad8374e",
+      "sig_asset": "MITS11.9.0.0-alpha+mp257.build.20261228.1-linux-arm64.tar.zst.sig"
+    }
+  }
+}
